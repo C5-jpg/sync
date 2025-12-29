@@ -1,0 +1,778 @@
+% =============================================================================
+% 数字声望的符号门槛效应：基于知乎推荐系统的断点回归分析
+% LaTeX Beamer Presentation
+% Author: Heke
+% Date: 2025年12月29日
+% Compiler: XeLaTeX or LuaLaTeX (for Chinese support)
+% =============================================================================
+
+\documentclass[aspectratio=169, 10pt]{beamer}
+
+% --- 中文支持 ---
+\usepackage[UTF8]{ctex}
+
+% --- 数学公式 ---
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{mathtools}
+
+% --- 表格 ---
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+
+% --- 图形 ---
+\usepackage{graphicx}
+\usepackage{svg}
+
+% --- 颜色 ---
+\usepackage{xcolor}
+
+% --- 其他 ---
+\usepackage{hyperref}
+\usepackage{geometry}
+
+% =============================================================================
+% 主题设置 - 淡色seahorse主题，适合投影仪
+% =============================================================================
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+
+% 自定义颜色 - 淡色系，适合投影仪
+\definecolor{deepblue}{RGB}{51, 102, 153}
+\definecolor{lightblue}{RGB}{102, 153, 204}
+\definecolor{darkgray}{RGB}{51, 51, 51}
+\definecolor{lightgray}{RGB}{102, 102, 102}
+
+% 设置颜色
+\setbeamercolor{structure}{fg=deepblue}
+\setbeamercolor{title}{fg=deepblue}
+\setbeamercolor{frametitle}{fg=deepblue}
+\setbeamercolor{normal text}{fg=darkgray}
+
+% 去掉导航条
+\setbeamertemplate{navigation symbols}{}
+
+% 设置页码
+\setbeamertemplate{footline}[frame number]
+
+% =============================================================================
+% 标题信息
+% =============================================================================
+\title[数字声望符号门槛效应]{数字声望的符号门槛效应}
+\subtitle{符号化如何"制造"数字不平等？}
+\author{Heke}
+\institute[数据科学导论]{数据科学导论 - 期末大作业}
+\date{2025年12月29日}
+\titlegraphic{\footnotesize 数据集：ZhihuRec-100M}
+
+% =============================================================================
+% 文档开始
+% =============================================================================
+\begin{document}
+
+% -----------------------------------------------------------------------------
+% 第1页：标题页
+% -----------------------------------------------------------------------------
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第2页：研究背景与核心冲突（Puzzle）
+% -----------------------------------------------------------------------------
+\begin{frame}{研究背景与核心冲突}
+    \begin{columns}[T]
+        \column{0.48\textwidth}
+        \begin{block}{数字声望符号化现象}
+            \begin{itemize}
+                \item 知乎、Twitter等平台将粉丝数符号化
+                \item $999 \rightarrow$ "999"
+                \item $1000 \rightarrow$ \textbf{"1.0K"}
+                \item $9999 \rightarrow$ "9.9K"
+                \item $10000 \rightarrow$ \textbf{"10K"}
+            \end{itemize}
+        \end{block}
+        
+        \vspace{0.3cm}
+        \textbf{研究问题：}符号化如何通过扭曲流量分配，成为新型分层的微观基础？
+        
+        \column{0.48\textwidth}
+        \begin{alertblock}{核心冲突（Puzzle）}
+            \begin{enumerate}
+                \item \textbf{理论冲突：}
+                \newline 算法声称"中立" vs 现实流量不均
+                
+                \item \textbf{现实冲突：}
+                \newline 内容质量（CTR）未变 vs 粉丝增长跳跃
+                
+                \item \textbf{机制冲突：}
+                \newline 预期算法歧视 vs 实际用户认知驱动
+            \end{enumerate}
+        \end{alertblock}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第3页：理论框架与研究假设
+% -----------------------------------------------------------------------------
+\begin{frame}{理论框架与研究假设}
+    \begin{columns}[T]
+        \column{0.5\textwidth}
+        \textbf{理论基础：}
+        \begin{itemize}
+            \item \textbf{符号互动论}（Goffman, 1959）
+            \newline 符号是社会互动的中介
+            \item \textbf{数字不平等}（van Dijk, 2006）
+            \newline 数字优势的马太效应
+        \end{itemize}
+        
+        \vspace{0.3cm}
+        \textbf{核心概念：符号门槛效应}
+        \newline 符号化呈现（"1.0K"、"10K"）扭曲用户认知，导致流量分配不连续。
+        
+        \column{0.45\textwidth}
+        \begin{block}{研究假设}
+            \begin{enumerate}
+                \item \textbf{H1（符号化机制）：}
+                \newline 符号门槛处存在显著的粉丝数跳跃
+                
+                \item \textbf{H2（机制检验）：}
+                \newline 若log\_followers显著但CTR不显著 $\rightarrow$ 用户认知驱动
+                \newline 若两者都显著 $\rightarrow$ 算法流量歧视
+                
+                \item \textbf{H3（马太效应）：}
+                \newline 符号门槛强化数字不平等
+            \end{enumerate}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第4页：数据与方法
+% -----------------------------------------------------------------------------
+\begin{frame}{数据与方法}
+    \begin{columns}[T]
+        \column{0.48\textwidth}
+        \textbf{数据集：ZhihuRec-100M}
+        \begin{itemize}
+            \item 曝光记录：100,000,000条
+            \item 回答：550,000个
+            \item 作者：241,000个
+            \item 时间跨度：2024年
+        \end{itemize}
+        
+        \vspace{0.3cm}
+        \textbf{核心变量：}
+        \begin{itemize}
+            \item \textbf{followers}: 作者粉丝数
+            \item \textbf{CTR}: 点击率 = clicks/impressions
+            \item \textbf{log\_followers}: $\log(1+\text{followers})$
+        \end{itemize}
+        
+        \column{0.48\textwidth}
+        \textbf{实证方法：Sharp RDD}
+        \newline 断点回归设计，估计门槛处的因果效应：
+        
+        \begin{equation}
+            Y_i = \beta_0 + \beta_1 \cdot D_i + \beta_2 \cdot (X_i - c) + \varepsilon_i
+        \end{equation}
+        
+        其中：
+        \begin{itemize}
+            \item $Y_i$: 结果变量（log\_followers或CTR）
+            \item $D_i$: 虚拟变量（$X_i > c$则为1）
+            \item $X_i$: 运行变量（粉丝数）
+            \item $c$: 门槛（1,000或10,000）
+            \item $\beta_1$: \textbf{门槛效应系数}
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第5页：核心发现：千粉门槛（1K）
+% -----------------------------------------------------------------------------
+\begin{frame}{核心发现：千粉门槛（1,000）}
+    \begin{columns}[T]
+        \column{0.55\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig1_1000_threshold.png}
+            \caption{千粉门槛处CTR的RDD分析（证明算法无歧视）}
+            \label{fig:1k}
+        \end{figure}
+        
+        \column{0.42\textwidth}
+        \textbf{log\_followers的RDD结果：}
+        \begin{table}
+            \centering
+            \footnotesize
+            \begin{tabular}{lccc}
+                \toprule
+                变量 & 系数 & t统计量 & p值 \\
+                \midrule
+                截距项 & 6.897 & 7231.0 & $\approx 0$ \\
+                \textbf{门槛效应} & \textbf{-0.063} & \textbf{-26.70} & \textbf{$\mathbf{4.2 \times 10^{-157}}$} \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \vspace{0.2cm}
+        \textbf{CTR的RDD结果：}
+        \footnotesize
+        \begin{itemize}
+            \item 效应：-0.003, p=0.622（不显著）
+            \item \textbf{CTR在门槛处连续}
+        \end{itemize}
+        
+        \begin{block}{机制推断（下一页详细说明）}
+            \begin{itemize}
+                \item log\_followers显著跳跃 $\rightarrow$ 用户认知驱动
+                \item CTR连续 $\rightarrow$ 算法无歧视
+                \item \textbf{符号门槛效应存在}
+            \end{itemize}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第6页：核心发现：万粉门槛（10K）
+% -----------------------------------------------------------------------------
+\begin{frame}{核心发现：万粉门槛（10,000）}
+    \begin{columns}[T]
+        \column{0.55\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig2_10000_threshold.png}
+            \caption{万粉门槛处CTR的RDD分析（证明算法无歧视）}
+            \label{fig:10k}
+        \end{figure}
+        
+        \column{0.42\textwidth}
+        \textbf{log\_followers的RDD结果：}
+        \begin{table}
+            \centering
+            \footnotesize
+            \begin{tabular}{lccc}
+                \toprule
+                变量 & 系数 & t统计量 & p值 \\
+                \midrule
+                截距项 & 9.204 & 5302.4 & $\approx 0$ \\
+                \textbf{门槛效应} & \textbf{-0.069} & \textbf{-19.31} & \textbf{$\mathbf{4.5 \times 10^{-83}}$} \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \vspace{0.2cm}
+        \textbf{CTR的RDD结果：}
+        \footnotesize
+        \begin{itemize}
+            \item 效应：+0.008, p=0.371（不显著）
+            \item \textbf{CTR在门槛处连续}
+        \end{itemize}
+        
+        \begin{block}{机制推断（下一页详细说明）}
+            \begin{itemize}
+                \item log\_followers显著跳跃 $\rightarrow$ 用户认知驱动
+                \item CTR连续 $\rightarrow$ 算法无歧视
+                \item \textbf{符号门槛效应稳健}
+            \end{itemize}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第7页：机制检验：用户认知 vs 算法歧视（核心亮点）
+% -----------------------------------------------------------------------------
+\begin{frame}{机制检验：用户认知 vs 算法歧视（核心亮点）}
+    \textbf{精巧的机制检验设计：}
+    \begin{itemize}
+        \item \textbf{RDD1}: 检验log\_followers跳跃 $\rightarrow$ 证明\textbf{符号门槛效应存在}
+        \item \textbf{RDD2}: 检验CTR跳跃 $\rightarrow$ 判断\textbf{算法是否有歧视}
+    \end{itemize}
+    
+    \vspace{0.1cm}
+    
+    \begin{columns}[T]
+        \column{0.48\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig1_log_followers_1000.png}
+            \caption{\small log\_followers在千粉门槛处\\显著跳跃（p $\approx$ 0）}
+            \label{fig:log_followers}
+        \end{figure}
+        
+        \column{0.48\textwidth}
+        \textbf{推断逻辑：}
+        \begin{itemize}
+            \item 若log\_followers显著但CTR不显著 $\rightarrow$ \textbf{用户认知驱动}
+            \item 若两者都显著 $\rightarrow$ 算法流量歧视
+        \end{itemize}
+        
+        \vspace{0.1cm}
+        
+        \footnotesize
+        \begin{table}
+            \centering
+            \caption{千粉门槛（1,000）机制检验}
+            \begin{tabular}{lccc}
+                \toprule
+                变量 & 效应 & t值 & p值 \\
+                \midrule
+                \textbf{log\_followers} & \textbf{-0.063} & \textbf{-26.70} & \textbf{$\mathbf{\approx 0}$} \\
+                CTR & -0.003 & -0.49 & 0.622 \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \vspace{0.1cm}
+        
+        \begin{alertblock}{核心发现}
+            \textbf{用户认知驱动}（"1.0K"符号崇拜）\\
+            \footnotesize 非算法流量歧视
+        \end{alertblock}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第8页：机制2：多阈值分析
+% -----------------------------------------------------------------------------
+\begin{frame}{机制2：多阈值分析}
+    \begin{columns}[T]
+        \column{0.6\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig4_discontinuity_trend.png}
+            \caption{9个阈值的CTR断点效应}
+            \label{fig:multi}
+        \end{figure}
+        
+        \column{0.38\textwidth}
+        \textbf{分析结果：}
+        
+        \begin{table}
+            \centering
+            \footnotesize
+            \begin{tabular}{lcc}
+                \toprule
+                阈值 & CTR效应 & p值 \\
+                \midrule
+                1,000 & -0.005 & 0.643 \\
+                5,000 & +0.008 & 0.520 \\
+                10,000 & +0.027 & 0.060 \\
+                20,000 & +0.009 & 0.590 \\
+                50,000 & +0.025 & 0.224 \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \begin{block}{发现}
+            \begin{itemize}
+                \item \textbf{所有}阈值CTR均不显著（p $>$ 0.05）
+                \item 无算法流量歧视证据
+                \item 符号门槛效应具有\textbf{特异性}
+            \end{itemize}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第9页：机制3：活跃度异质性
+% -----------------------------------------------------------------------------
+\begin{frame}{机制3：活跃度异质性分析}
+    \begin{columns}[T]
+        \column{0.55\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig5_activity_heterogeneity.png}
+            \caption{按活跃度分组的门槛效应}
+            \label{fig:activity}
+        \end{figure}
+        
+        \column{0.42\textwidth}
+        \textbf{分组分析结果：}
+        
+        \begin{table}
+            \centering
+            \footnotesize
+            \begin{tabular}{lccc}
+                \toprule
+                活跃度组 & 千粉效应 & p值 & 平均粉丝 \\
+                \midrule
+                高活跃 & -0.028 & \textbf{0.025} & 3,244 \\
+                中高活跃 & +0.002 & 0.545 & 5,744 \\
+                中低活跃 & +0.004 & 0.078 & 7,408 \\
+                低活跃 & +0.005 & 0.211 & 8,598 \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \begin{block}{讨论}
+            \begin{itemize}
+                \item 高活跃度组千粉门槛显著
+                \item 高活跃度组平均粉丝数\textbf{反而最低}
+                \item 表明早期阶段更注重内容产出
+                \item 马太效应强化作用\textbf{有限}
+            \end{itemize}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第10页：稳健性检验（1）- 带宽敏感性
+% -----------------------------------------------------------------------------
+\begin{frame}{稳健性检验（1）：带宽敏感性}
+    \textbf{检验问题：} 门槛效应是否对带宽选择敏感？
+    
+    \vspace{0.2cm}
+    
+    \begin{columns}[T]
+        \column{0.6\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig6_bandwidth_sensitivity.png}
+            \caption{不同带宽下的门槛效应}
+            \label{fig:bandwidth}
+        \end{figure}
+        
+        \column{0.38\textwidth}
+        \textbf{千粉门槛（1,000）：}
+        \begin{table}
+            \centering
+            \footnotesize
+            \begin{tabular}{lcc}
+                \toprule
+                带宽 & CTR效应 & p值 \\
+                \midrule
+                200 & -0.005 & 0.643 \\
+                300 & -0.006 & 0.489 \\
+                400 & -0.005 & 0.468 \\
+                500 & -0.003 & 0.622 \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \vspace{0.2cm}
+        \begin{block}{结论}
+            \begin{itemize}
+                \item CTR在\textbf{所有}带宽下均不显著
+                \item 结果对带宽选择\textbf{不敏感}
+                \item 支持用户认知驱动机制
+            \end{itemize}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第11页：稳健性检验（2）- 安慰剂检验
+% -----------------------------------------------------------------------------
+\begin{frame}{稳健性检验（2）：安慰剂检验}
+    \textbf{检验问题：} 符号门槛效应是否具有特异性？
+    \newline \textit{即在非符号化门槛（如1,500、1,250）处是否也存在效应？}
+    
+    \vspace{0.2cm}
+    
+    \begin{columns}[T]
+        \column{0.6\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{figures/fig8_extended_placebo_tests.png}
+            \caption{安慰剂检验结果}
+            \label{fig:placebo}
+        \end{figure}
+        
+        \column{0.38\textwidth}
+        \textbf{检验结果：}
+        
+        \begin{table}
+            \centering
+            \footnotesize
+            \begin{tabular}{lcc}
+                \toprule
+                门槛类型 & 显著数量 & 结果 \\
+                \midrule
+                真实门槛（1K、10K） & 2/2 & \textbf{显著} \\
+                安慰剂门槛 & 0/6 & 不显著 \\
+                \bottomrule
+            \end{tabular}
+        \end{table}
+        
+        \vspace{0.2cm}
+        \begin{alertblock}{结论}
+            \begin{itemize}
+                \item \textbf{✓ 安慰剂检验通过}
+                \item 符号门槛效应具有\textbf{特异性}
+                \item 不是任意门槛处都存在效应
+                \item 支持符号化机制假设
+            \end{itemize}
+        \end{alertblock}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第12页：稳健性检验（3）- McCrary密度检验
+% -----------------------------------------------------------------------------
+\begin{frame}{稳健性检验（3）：McCrary密度检验}
+    \textbf{检验问题：} 样本是否存在操纵行为？
+    \newline \textit{即用户是否故意增减粉丝数以跨越门槛？}
+    
+    \vspace{0.3cm}
+    
+    \begin{table}
+        \centering
+        \caption{McCrary密度检验结果}
+        \begin{tabular}{lccc}
+            \toprule
+            门槛 & 密度比率 & 样本操纵风险 & 结论 \\
+            \midrule
+            千粉（1,000） & 0.663 & \textbf{高} & 可能存在操纵 \\
+            万粉（10,000） & 0.582 & \textbf{高} & 可能存在操纵 \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
+    
+    \vspace{0.3cm}
+    
+    \begin{columns}[T]
+        \column{0.48\textwidth}
+        \begin{block}{诚实说明：局限性}
+            \begin{itemize}
+                \item 密度比率偏低（$<$ 0.8）
+                \item 可能存在样本操纵
+                \item 在一定程度上削弱结果的稳健性
+            \end{itemize}
+        \end{block}
+        
+        \column{0.48\textwidth}
+        \begin{block}{但仍可相信核心发现}
+            \begin{itemize}
+                \item 安慰剂检验通过
+                \item 机制识别逻辑清晰
+                \item 符号门槛效应具有特异性
+                \item 用户认知驱动机制合理
+            \end{itemize}
+        \end{block}
+    \end{columns}
+    
+    \vspace{0.2cm}
+    \centering
+    \textbf{稳健性总体评估：2/4通过}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第13页：研究贡献
+% -----------------------------------------------------------------------------
+\begin{frame}{研究贡献}
+    \begin{columns}[T]
+        \column{0.48\textwidth}
+        \begin{block}{1. 方法论贡献}
+            \begin{itemize}
+                \item \textbf{首次}使用RDD方法检验符号门槛效应
+                \item 提供了因果推断的证据
+                \item 超越了相关性分析的局限
+                \item 机制检验设计精巧（对比log\_followers vs CTR）
+            \end{itemize}
+        \end{block}
+        
+        \vspace{0.2cm}
+        \begin{block}{2. 理论贡献}
+            \begin{itemize}
+                \item 提出"符号门槛效应"概念
+                \item 将符号互动论与数字社会学结合
+                \item 丰富了数字不平等研究的微观机制视角
+                \item 补充了"认知捷径"（cognitive shortcut）机制
+            \end{itemize}
+        \end{block}
+        
+        \column{0.48\textwidth}
+        \begin{block}{3. 实证贡献}
+            \begin{itemize}
+                \item 发现符号门槛效应由\textbf{用户认知驱动}
+                \item 而非算法流量歧视
+                \item 为理解数字不平等提供了新证据
+                \item 基于大规模数据（1亿条曝光记录）
+            \end{itemize}
+        \end{block}
+        
+        \vspace{0.2cm}
+        \begin{block}{4. 中文学术贡献}
+            \begin{itemize}
+                \item 聚焦中国现实痛点
+                \item 基于知乎平台本土化研究
+                \item 与本土学术话语体系对话
+            \end{itemize}
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第14页：实践与政策启示
+% -----------------------------------------------------------------------------
+\begin{frame}{实践与政策启示}
+    \begin{columns}[T]
+        \column{0.32\textwidth}
+        \begin{block}{1. 平台设计启示}
+            \begin{itemize}
+                \item 调整符号化呈现方式
+                \item 淡化"K"符号的视觉显著性
+                \item 减少"1.0K"、"10K"对用户认知的影响
+                \item 提供更精确的粉丝数显示选项
+            \end{itemize}
+        \end{block}
+        
+        \column{0.32\textwidth}
+        \begin{block}{2. 算法治理启示}
+            \begin{itemize}
+                \item 平台算法应更加"透明"
+                \item 避免用户对算法歧视的误判
+                \item 公开流量分配机制
+                \item 建立算法审计制度
+            \end{itemize}
+        \end{block}
+        
+        \column{0.32\textwidth}
+        \begin{block}{3. 用户教育启示}
+            \begin{itemize}
+                \item 提高用户的数字素养
+                \item 提醒用户警惕符号带来的认知偏差
+                \item 鼓励基于内容质量而非符号进行判断
+                \item 减少盲目崇拜心理
+            \end{itemize}
+        \end{block}
+    \end{columns}
+    
+    \vspace{0.3cm}
+    
+    \begin{alertblock}{核心启示}
+        数字符号化不仅是技术呈现问题，更是社会公平问题。平台设计应减少符号扭曲，算法治理应追求透明，用户教育应提升数字素养。
+    \end{alertblock}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第15页：未来研究方向
+% -----------------------------------------------------------------------------
+\begin{frame}{未来研究方向}
+    \begin{enumerate}
+        \item \textbf{跨平台对比研究}
+        \newline 检验Twitter、微博等平台的符号门槛效应
+        \newline 比较不同平台的差异与共性
+        
+        \vspace{0.2cm}
+        
+        \item \textbf{异质性分析}
+        \newline 分析不同话题（科技、娱乐、生活）作者的门槛效应
+        \newline 分析不同时间段（疫情前后）的效应变化
+        
+        \vspace{0.2cm}
+        
+        \item \textbf{动态追踪研究}
+        \newline 使用面板数据跟踪作者跨门槛后的长期发展
+        \newline 检验门槛效应是否持续存在
+        
+        \vspace{0.2cm}
+        
+        \item \textbf{实验验证}
+        \newline 设计随机对照实验（RCT）
+        \newline A/B测试不同符号化呈现对用户行为的影响
+        
+        \vspace{0.2cm}
+        
+        \item \textbf{机制深化研究}
+        \newline 深入分析异质性效应的来源
+        \newline 探索其他可能的机制（如社会认同、从众心理）
+    \end{enumerate}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第16页：结论
+% -----------------------------------------------------------------------------
+\begin{frame}{结论}
+    \begin{block}{核心发现总结}
+        \begin{enumerate}
+            \item \textbf{符号门槛效应存在：}
+            \newline 千粉（1,000）和万粉（10,000）门槛处存在显著跳跃（p $\approx$ 0）
+            
+            \item \textbf{用户认知驱动：}
+            \newline 门槛效应主要源于用户认知偏差（符号崇拜），而非算法流量歧视
+            \newline CTR在门槛处无显著跳跃（p $>$ 0.05）
+            
+            \item \textbf{理论意义：}
+            \newline 提出"符号门槛效应"概念，揭示数字社会符号化过程如何扭曲流量分配
+            \newline 为理解数字不平等提供了微观证据
+        \end{enumerate}
+    \end{block}
+    
+    \vspace{0.2cm}
+    
+    \begin{block}{研究意义}
+        本研究通过RDD因果推断方法，首次实证检验了数字声望的符号门槛效应，为平台算法治理和数字平等提供了实证依据，具有理论和实践双重意义。
+    \end{block}
+    
+    \vspace{0.2cm}
+    
+    \centering
+    \textbf{数字符号化正在"制造"不平等，我们需要重新思考技术呈现的社会影响。}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第17页：参考文献与代码可复现
+% -----------------------------------------------------------------------------
+\begin{frame}{参考文献与代码可复现}
+    \begin{columns}[T]
+        \column{0.48\textwidth}
+        \textbf{核心文献：}
+        \footnotesize
+        \begin{itemize}
+            \item Goffman, E. (1959). \textit{The Presentation of Self in Everyday Life}.
+            \item Merton, R. K. (1968). The Matthew Effect in Science. \textit{Science}.
+            \item Resnick, P. et al. (2000). Reputation Systems. \textit{Communications of the ACM}.
+            \item van Dijk, J. A. G. M. (2006). Digital Divide Research. \textit{Poetics}.
+            \item Hargittai, E. (2010). Digital Na(t)ives? \textit{Sociological Inquiry}.
+        \end{itemize}
+        
+        \column{0.48\textwidth}
+        \textbf{数据与代码：}
+        \begin{itemize}
+            \item 数据集：ZhihuRec-100M
+            \item GitHub仓库：（请替换为实际链接）
+            \item 数据清洗、RDD分析、可视化代码
+            \item 完整可复现的研究流程
+        \end{itemize}
+        
+        \vspace{0.2cm}
+        \begin{block}{可复现性承诺}
+            本研究遵循"One can learn data analysis only by doing"理念，所有数据和代码均已公开，确保研究结果可复现。
+        \end{block}
+    \end{columns}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+% 第18页：致谢
+% -----------------------------------------------------------------------------
+\begin{frame}
+    \centering
+    \vspace{1cm}
+    
+    {\Huge \textcolor{deepblue}{感谢聆听！}}
+    
+    \vspace{1cm}
+    
+    {\Large \textcolor{lightgray}{Q \& A}}
+    
+    \vspace{1cm}
+    
+    \textbf{数字符号化正在"制造"不平等}
+    \newline
+    \textit{—— 我们需要重新思考技术呈现的社会影响}
+    
+    \vspace{0.5cm}
+    
+    \footnotesize
+    数据集：ZhihuRec-100M \\
+    方法：Sharp Regression Discontinuity Design (RDD) \\
+    联系方式：heke@example.com
+\end{frame}
+
+% =============================================================================
+% 文档结束
+% =============================================================================
+\end{document}

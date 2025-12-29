@@ -1,0 +1,2841 @@
+----------------------------------------
+Start Sync: 2025-12-21 22:06:08
+[main f129986] Auto-save: 2025-12-21 22:06
+ 7 files changed, 368 insertions(+)
+ create mode 100755 download_data.sh
+ create mode 100644 github_sync.log
+ create mode 100644 src/add_headers_fixed.py
+ create mode 100644 src/add_headers_permanently.py
+ create mode 100755 src/auto_github_sync.sh
+ create mode 100644 src/data_loader.py
+ create mode 100644 src/generate_preview.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   97726a3..f129986  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-21 22:30:01
+[main 1c4016e] Auto-save: 2025-12-21 22:30
+ 1 file changed, 15 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f129986..1c4016e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-21 23:00:01
+[main 26c48c2] Auto-save: 2025-12-21 23:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1c4016e..26c48c2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-21 23:30:01
+[main c04c5fb] Auto-save: 2025-12-21 23:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   26c48c2..c04c5fb  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 00:00:01
+[main 0a3dfc5] Auto-save: 2025-12-22 00:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c04c5fb..0a3dfc5  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 00:30:01
+[main 63faec1] Auto-save: 2025-12-22 00:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0a3dfc5..63faec1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 01:00:01
+[main c999384] Auto-save: 2025-12-22 01:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   63faec1..c999384  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 01:30:01
+[main fc4d1b6] Auto-save: 2025-12-22 01:30
+ 2 files changed, 75 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c999384..fc4d1b6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 02:00:01
+[main 66e8b6e] Auto-save: 2025-12-22 02:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fc4d1b6..66e8b6e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 02:30:01
+[main 6807154] Auto-save: 2025-12-22 02:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   66e8b6e..6807154  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 03:00:01
+[main dae06e9] Auto-save: 2025-12-22 03:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6807154..dae06e9  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 03:30:01
+[main ed21063] Auto-save: 2025-12-22 03:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   dae06e9..ed21063  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 04:00:01
+[main a994aaa] Auto-save: 2025-12-22 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ed21063..a994aaa  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 04:30:01
+[main a5ed136] Auto-save: 2025-12-22 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a994aaa..a5ed136  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 05:00:01
+[main 05af42c] Auto-save: 2025-12-22 05:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a5ed136..05af42c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 05:30:01
+[main 15c0cd9] Auto-save: 2025-12-22 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   05af42c..15c0cd9  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 06:00:01
+[main 0522a09] Auto-save: 2025-12-22 06:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   15c0cd9..0522a09  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 06:30:01
+[main a1d5cfe] Auto-save: 2025-12-22 06:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0522a09..a1d5cfe  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 07:00:01
+[main 3c40dd1] Auto-save: 2025-12-22 07:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a1d5cfe..3c40dd1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 07:30:01
+[main d28c416] Auto-save: 2025-12-22 07:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3c40dd1..d28c416  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 08:00:01
+[main 850e8d7] Auto-save: 2025-12-22 08:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d28c416..850e8d7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 08:30:01
+[main 227fc7d] Auto-save: 2025-12-22 08:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   850e8d7..227fc7d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 09:00:01
+[main 55e5044] Auto-save: 2025-12-22 09:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   227fc7d..55e5044  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 09:30:01
+[main 87396fc] Auto-save: 2025-12-22 09:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   55e5044..87396fc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 10:00:01
+[main 0639248] Auto-save: 2025-12-22 10:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   87396fc..0639248  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 10:30:01
+[main 2f22169] Auto-save: 2025-12-22 10:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0639248..2f22169  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 11:00:01
+[main 0442a6c] Auto-save: 2025-12-22 11:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2f22169..0442a6c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 11:30:01
+[main 08acba8] Auto-save: 2025-12-22 11:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0442a6c..08acba8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 12:00:01
+[main a539e1f] Auto-save: 2025-12-22 12:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   08acba8..a539e1f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 12:30:01
+[main aefe8e7] Auto-save: 2025-12-22 12:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a539e1f..aefe8e7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 13:00:01
+[main 4aa85e7] Auto-save: 2025-12-22 13:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   aefe8e7..4aa85e7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 13:30:01
+[main 6284e4c] Auto-save: 2025-12-22 13:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4aa85e7..6284e4c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 14:00:01
+[main 5061eed] Auto-save: 2025-12-22 14:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6284e4c..5061eed  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 14:30:01
+[main 032ce2c] Auto-save: 2025-12-22 14:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5061eed..032ce2c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 15:00:01
+[main 48a6a05] Auto-save: 2025-12-22 15:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   032ce2c..48a6a05  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 15:30:01
+[main cb77094] Auto-save: 2025-12-22 15:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   48a6a05..cb77094  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 16:00:01
+[main a2ee1c6] Auto-save: 2025-12-22 16:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   cb77094..a2ee1c6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 16:30:01
+[main a7a641e] Auto-save: 2025-12-22 16:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a2ee1c6..a7a641e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 17:00:01
+[main e10a149] Auto-save: 2025-12-22 17:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a7a641e..e10a149  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 17:30:01
+[main 5dce209] Auto-save: 2025-12-22 17:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e10a149..5dce209  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 18:00:01
+[main 5c0eb09] Auto-save: 2025-12-22 18:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5dce209..5c0eb09  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 18:30:01
+[main 56fafa4] Auto-save: 2025-12-22 18:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5c0eb09..56fafa4  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 19:00:01
+[main fa5e292] Auto-save: 2025-12-22 19:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   56fafa4..fa5e292  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 19:30:02
+[main 50cbc25] Auto-save: 2025-12-22 19:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fa5e292..50cbc25  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 20:00:01
+[main 6bfc20d] Auto-save: 2025-12-22 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   50cbc25..6bfc20d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 20:30:02
+[main 9f7835d] Auto-save: 2025-12-22 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6bfc20d..9f7835d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 21:00:02
+[main 1b621a1] Auto-save: 2025-12-22 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9f7835d..1b621a1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 21:30:18
+[main 47535e7] Auto-save: 2025-12-22 21:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1b621a1..47535e7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 22:00:14
+[main 6a4f2d0] Auto-save: 2025-12-22 22:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   47535e7..6a4f2d0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 22:30:01
+[main 532a33f] Auto-save: 2025-12-22 22:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6a4f2d0..532a33f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 23:00:09
+[main e0dfd25] Auto-save: 2025-12-22 23:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   532a33f..e0dfd25  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-22 23:30:58
+[main bf6cee3] Auto-save: 2025-12-22 23:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e0dfd25..bf6cee3  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 00:00:01
+[main 90facb9] Auto-save: 2025-12-23 00:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   bf6cee3..90facb9  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 00:30:01
+[main d207dd7] Auto-save: 2025-12-23 00:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   90facb9..d207dd7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 01:00:01
+[main 06156c6] Auto-save: 2025-12-23 01:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d207dd7..06156c6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 01:30:02
+[main f31eeb6] Auto-save: 2025-12-23 01:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   06156c6..f31eeb6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 02:00:46
+[main 5e4940a] Auto-save: 2025-12-23 02:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f31eeb6..5e4940a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 02:30:01
+[main 7789213] Auto-save: 2025-12-23 02:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5e4940a..7789213  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 03:00:01
+[main bbcdbac] Auto-save: 2025-12-23 03:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7789213..bbcdbac  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 03:30:46
+[main 9d1593c] Auto-save: 2025-12-23 03:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   bbcdbac..9d1593c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 04:00:45
+[main d00f628] Auto-save: 2025-12-23 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9d1593c..d00f628  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 04:30:49
+[main 7fa7552] Auto-save: 2025-12-23 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d00f628..7fa7552  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 05:01:04
+[main 675022b] Auto-save: 2025-12-23 05:01
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7fa7552..675022b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 05:30:01
+[main 753028e] Auto-save: 2025-12-23 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   675022b..753028e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 06:01:53
+[main 456fef4] Auto-save: 2025-12-23 06:01
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   753028e..456fef4  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 09:18:48
+[main c424ac0] Auto-save: 2025-12-23 09:18
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   456fef4..c424ac0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 09:30:12
+[main 2c73d3b] Auto-save: 2025-12-23 09:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c424ac0..2c73d3b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 10:00:01
+[main 752834b] Auto-save: 2025-12-23 10:00
+ 2 files changed, 228 insertions(+)
+ create mode 100644 src/visualize_zhihurec.py
+----------------------------------------
+Start Sync: 2025-12-23 15:00:01
+[main bf8ed80] Auto-save: 2025-12-23 15:00
+ 1 file changed, 5 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2c73d3b..bf8ed80  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 15:30:01
+[main 604c2fb] Auto-save: 2025-12-23 15:30
+ 4 files changed, 95 insertions(+), 98 deletions(-)
+ create mode 100644 output/1_user_capability_rose.png
+ create mode 100644 output/5_device_distribution.png
+To github.com:C5-jpg/ZhihuRec-Project.git
+   bf8ed80..604c2fb  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 16:00:01
+[main 8378236] Auto-save: 2025-12-23 16:00
+ 7 files changed, 269 insertions(+), 209 deletions(-)
+ create mode 100644 output/1_user_rose.png
+ create mode 100644 output/2_token_tsne.png
+ create mode 100644 output/3_activity_heatmap.png
+ create mode 100644 output/4_like_dist.png
+ create mode 100644 output/5_device.png
+ rewrite src/visualize_zhihurec.py (68%)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   604c2fb..8378236  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 16:30:01
+[main a65b2bf] Auto-save: 2025-12-23 16:30
+ 1 file changed, 14 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8378236..a65b2bf  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 17:00:01
+[main 4a026aa] Auto-save: 2025-12-23 17:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a65b2bf..4a026aa  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 17:30:01
+[main 4a289c0] Auto-save: 2025-12-23 17:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4a026aa..4a289c0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 18:00:01
+[main eedd682] Auto-save: 2025-12-23 18:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4a289c0..eedd682  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 18:30:01
+[main 0295b95] Auto-save: 2025-12-23 18:30
+ 9 files changed, 1049 insertions(+)
+ create mode 100644 data_analysis_plan.md
+ create mode 100644 "input/251221-\345\217\257\344\273\245\345\260\235\350\257\225\347\232\204\346\226\271\345\220\221-\346\234\200\346\226\260plan.md"
+ create mode 100644 "input/\344\270\216\350\257\276\347\250\213\347\232\204\347\273\223\345\220\210.md"
+ create mode 100644 "input/\346\225\260\346\215\256\347\211\271\347\202\271.md"
+ create mode 100644 "input/\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272-\344\270\244\345\210\206\351\222\237\346\261\207\346\212\245\350\204\232\346\234\254.md"
+ create mode 100644 "input/\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272-\346\234\237\346\234\253\344\275\234\344\270\232-\351\200\211\351\242\230\346\200\235\350\267\257-\345\205\210\345\260\204\347\256\255.md"
+ create mode 100644 "input/\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272-\351\200\211\351\242\230\346\200\235\350\200\203.md"
+ create mode 100644 "input/\347\216\260\345\234\250\346\240\271\346\215\256\346\210\221\347\232\204\347\237\245\344\271\216\346\225\260\346\215\256\351\233\206\347\232\204\347\211\271\347\202\271\344\273\245\345\217\212\345\221\203\346\234\200\347\273\210\347\241\256\345\256\232\347\232\204\347\233\270\345\205\263\346\226\271\346\263\225\344\273\245\345\217\212\347\273\223\345\220\210\350\200\201\345\270\210\344\270\212\350\257\276\346\211\200\350\256\262\347\232\204\345\206\205\345\256\271\344\273\245\345\217\212\350\257\276\347\250\213\345\244\247\347\272\262\346\237\245\345\210\260\347\232\204\346\226\271....md"
+To github.com:C5-jpg/ZhihuRec-Project.git
+   eedd682..0295b95  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 19:00:01
+[main 04e87ef] Auto-save: 2025-12-23 19:00
+ 8 files changed, 355 insertions(+), 213 deletions(-)
+ rewrite data_analysis_plan.md (99%)
+ create mode 100644 figures/1_traffic_trend.png
+ create mode 100644 figures/2_user_activity_distribution.png
+ create mode 100644 figures/3_answer_correlations.png
+ create mode 100644 src/1_initial_analysis.py
+ rewrite src/data_loader.py (99%)
+ create mode 100644 src/utils.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0295b95..04e87ef  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 19:30:01
+[main 0310891] Auto-save: 2025-12-23 19:30
+ 1 file changed, 15 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   04e87ef..0310891  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 20:00:01
+[main 470af69] Auto-save: 2025-12-23 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0310891..470af69  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 20:30:01
+[main 56be8b7] Auto-save: 2025-12-23 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   470af69..56be8b7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 21:00:01
+[main f30ceaa] Auto-save: 2025-12-23 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   56be8b7..f30ceaa  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 21:30:01
+[main 54f26a7] Auto-save: 2025-12-23 21:30
+ 12 files changed, 620 insertions(+)
+ create mode 100644 causal_inference_plan.md
+ create mode 100644 figures/2_user_activity_distribution_refined.png
+ create mode 100644 figures/3_answer_correlations_refined.png
+ create mode 100644 figures/4_traffic_trend_refined.png
+ create mode 100644 figures/5_stylized_fact_breadth_vs_hhi.png
+ create mode 100644 figures/5_stylized_fact_refined.png
+ rename data_analysis_plan.md => input/data_analysis_plan.md (100%)
+ create mode 100644 input/final_research_plan.md
+ create mode 100644 src/2_refined_vis.py
+ create mode 100644 src/3_stylized_facts.py
+ create mode 100644 src/4_refined_vis_suite.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f30ceaa..54f26a7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 22:00:01
+[main 42d068e] Auto-save: 2025-12-23 22:00
+ 1 file changed, 19 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   54f26a7..42d068e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 22:30:01
+[main 2d5ea9d] Auto-save: 2025-12-23 22:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   42d068e..2d5ea9d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 23:00:01
+[main ba9e812] Auto-save: 2025-12-23 23:00
+ 4 files changed, 140 insertions(+)
+ create mode 100644 figures/5a_stylized_distributions.png
+ create mode 100644 figures/5b_stylized_relationship.png
+ create mode 100644 src/6_data_exploration_advanced.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   56323aa..ba9e812  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-23 23:30:01
+[main e2215e4] Auto-save: 2025-12-23 23:30
+ 3 files changed, 486 insertions(+)
+ create mode 100644 input/feasibility_analysis_abc.md
+ create mode 100644 src/7_advanced_metrics.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ba9e812..e2215e4  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 00:00:01
+[main f534085] Auto-save: 2025-12-24 00:00
+ 2 files changed, 16 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e2215e4..f534085  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 00:30:01
+[main 761db38] Auto-save: 2025-12-24 00:30
+ 4 files changed, 554 insertions(+)
+ create mode 100644 logs/calc_metrics.log
+ create mode 100755 run_background.sh
+ create mode 100644 src/7_advanced_metrics_gpu.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f534085..761db38  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 01:00:01
+[main 3b5608d] Auto-save: 2025-12-24 01:00
+ 2 files changed, 43 insertions(+), 1 deletion(-)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   761db38..3b5608d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 01:30:01
+[main 4b57d2e] Auto-save: 2025-12-24 01:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3b5608d..4b57d2e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 02:00:01
+[main 7452af2] Auto-save: 2025-12-24 02:00
+ 3 files changed, 31 insertions(+), 47 deletions(-)
+ rewrite logs/calc_metrics.log (97%)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4b57d2e..7452af2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 02:30:01
+[main 14ed3cc] Auto-save: 2025-12-24 02:30
+ 1 file changed, 2 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   dd06416..14ed3cc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 03:00:01
+[main 07f53d8] Auto-save: 2025-12-24 03:00
+ 3 files changed, 376 insertions(+), 532 deletions(-)
+ create mode 100644 advanced_metrics.log
+ rewrite src/7_advanced_metrics_gpu.py (93%)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   14ed3cc..07f53d8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 03:30:01
+[main da36ee5] Auto-save: 2025-12-24 03:30
+ 1 file changed, 10 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   07f53d8..da36ee5  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 04:00:01
+[main 47e843e] Auto-save: 2025-12-24 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   da36ee5..47e843e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 04:30:01
+[main a3f7e08] Auto-save: 2025-12-24 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   47e843e..a3f7e08  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 05:00:01
+[main 0f0dd3e] Auto-save: 2025-12-24 05:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a3f7e08..0f0dd3e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 05:30:01
+[main f489f88] Auto-save: 2025-12-24 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0f0dd3e..f489f88  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 06:00:01
+[main 6d6c289] Auto-save: 2025-12-24 06:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f489f88..6d6c289  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 06:30:01
+[main 8573c20] Auto-save: 2025-12-24 06:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6d6c289..8573c20  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 07:00:01
+[main c4dbd56] Auto-save: 2025-12-24 07:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8573c20..c4dbd56  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 07:30:01
+[main c8c9b2a] Auto-save: 2025-12-24 07:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c4dbd56..c8c9b2a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 08:00:01
+[main 02d8190] Auto-save: 2025-12-24 08:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c8c9b2a..02d8190  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 08:30:01
+[main 19b7339] Auto-save: 2025-12-24 08:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   02d8190..19b7339  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 09:00:01
+[main a1be4c6] Auto-save: 2025-12-24 09:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   19b7339..a1be4c6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 09:30:01
+[main d84015f] Auto-save: 2025-12-24 09:30
+ 6 files changed, 205 insertions(+)
+ create mode 100644 Research_Findings_Summary.md
+ create mode 100644 figures/path_a_span_dist.png
+ create mode 100644 figures/path_b_algo_cage.png
+ create mode 100644 figures/path_c_active_ratio.png
+ create mode 100644 src/8_visualize_results.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a1be4c6..d84015f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 10:00:01
+[main 386c2b6] Auto-save: 2025-12-24 10:00
+ 1 file changed, 13 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d84015f..386c2b6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 10:30:01
+[main 95ce47d] Auto-save: 2025-12-24 10:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   386c2b6..95ce47d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 11:00:01
+[main 1febf52] Auto-save: 2025-12-24 11:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   95ce47d..1febf52  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 11:30:01
+[main 89a56a1] Auto-save: 2025-12-24 11:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1febf52..89a56a1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 12:00:01
+[main 79aaf13] Auto-save: 2025-12-24 12:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   89a56a1..79aaf13  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 12:30:01
+[main 5948da0] Auto-save: 2025-12-24 12:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   79aaf13..5948da0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 13:00:01
+[main 2e2713f] Auto-save: 2025-12-24 13:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5948da0..2e2713f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 13:30:01
+[main 211d5f5] Auto-save: 2025-12-24 13:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2e2713f..211d5f5  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 14:00:01
+[main 8e07225] Auto-save: 2025-12-24 14:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   211d5f5..8e07225  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 14:30:02
+[main 29c7346] Auto-save: 2025-12-24 14:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8e07225..29c7346  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 15:00:01
+[main 153af8b] Auto-save: 2025-12-24 15:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   29c7346..153af8b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 15:30:01
+[main ca53e50] Auto-save: 2025-12-24 15:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   153af8b..ca53e50  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 16:00:01
+[main ef28fd0] Auto-save: 2025-12-24 16:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ca53e50..ef28fd0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 16:30:01
+[main dc24421] Auto-save: 2025-12-24 16:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ef28fd0..dc24421  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 17:00:01
+[main 8de7bed] Auto-save: 2025-12-24 17:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   dc24421..8de7bed  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 17:30:02
+[main 938a392] Auto-save: 2025-12-24 17:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8de7bed..938a392  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 18:00:01
+[main 996ab4e] Auto-save: 2025-12-24 18:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   938a392..996ab4e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 18:30:01
+[main ae85c30] Auto-save: 2025-12-24 18:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   996ab4e..ae85c30  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 19:00:01
+[main fea9cf8] Auto-save: 2025-12-24 19:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ae85c30..fea9cf8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 19:30:01
+[main 66efedf] Auto-save: 2025-12-24 19:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fea9cf8..66efedf  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 20:00:01
+[main 2d042d2] Auto-save: 2025-12-24 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   66efedf..2d042d2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 20:30:01
+[main 4d2f91b] Auto-save: 2025-12-24 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2d042d2..4d2f91b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 21:00:01
+[main 2865d47] Auto-save: 2025-12-24 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4d2f91b..2865d47  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 21:30:01
+[main 034c802] Auto-save: 2025-12-24 21:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2865d47..034c802  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 22:00:01
+[main 7ef8175] Auto-save: 2025-12-24 22:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   034c802..7ef8175  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 22:30:01
+[main e226448] Auto-save: 2025-12-24 22:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7ef8175..e226448  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 23:00:01
+[main 1795987] Auto-save: 2025-12-24 23:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e226448..1795987  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-24 23:30:01
+[main d970908] Auto-save: 2025-12-24 23:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1795987..d970908  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 00:00:01
+[main 8edf668] Auto-save: 2025-12-25 00:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d970908..8edf668  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 00:30:01
+[main e811ea8] Auto-save: 2025-12-25 00:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8edf668..e811ea8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 01:00:01
+[main 8fade39] Auto-save: 2025-12-25 01:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e811ea8..8fade39  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 01:30:01
+[main 979f782] Auto-save: 2025-12-25 01:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8fade39..979f782  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 02:00:01
+[main 2f1e014] Auto-save: 2025-12-25 02:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   979f782..2f1e014  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 02:30:01
+[main b2a10cd] Auto-save: 2025-12-25 02:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2f1e014..b2a10cd  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 03:00:01
+[main 2af1f55] Auto-save: 2025-12-25 03:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b2a10cd..2af1f55  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 03:30:01
+[main cbf8331] Auto-save: 2025-12-25 03:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2af1f55..cbf8331  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 04:00:01
+[main eba8443] Auto-save: 2025-12-25 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   cbf8331..eba8443  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 04:30:01
+[main c4a42fa] Auto-save: 2025-12-25 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   eba8443..c4a42fa  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 05:00:01
+[main ab104b1] Auto-save: 2025-12-25 05:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c4a42fa..ab104b1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 05:30:01
+[main ded6a0d] Auto-save: 2025-12-25 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ab104b1..ded6a0d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 06:00:01
+[main c31987b] Auto-save: 2025-12-25 06:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ded6a0d..c31987b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 06:30:01
+[main f3e7c06] Auto-save: 2025-12-25 06:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c31987b..f3e7c06  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 07:00:01
+[main 3099fdb] Auto-save: 2025-12-25 07:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f3e7c06..3099fdb  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 07:30:01
+[main 724784e] Auto-save: 2025-12-25 07:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3099fdb..724784e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 08:00:01
+[main 8e45637] Auto-save: 2025-12-25 08:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   724784e..8e45637  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 08:30:01
+[main 14cd15b] Auto-save: 2025-12-25 08:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8e45637..14cd15b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 09:00:01
+[main 3390eb8] Auto-save: 2025-12-25 09:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   14cd15b..3390eb8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 09:30:01
+[main 019878d] Auto-save: 2025-12-25 09:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3390eb8..019878d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 10:00:01
+[main 6ffd7e8] Auto-save: 2025-12-25 10:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   019878d..6ffd7e8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 10:30:01
+[main 315f940] Auto-save: 2025-12-25 10:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6ffd7e8..315f940  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 11:00:01
+[main f056064] Auto-save: 2025-12-25 11:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   315f940..f056064  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 11:30:01
+[main 4845f8d] Auto-save: 2025-12-25 11:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f056064..4845f8d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 12:00:01
+[main 7ee717f] Auto-save: 2025-12-25 12:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4845f8d..7ee717f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 12:30:01
+[main 5fb6ed5] Auto-save: 2025-12-25 12:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7ee717f..5fb6ed5  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 13:00:01
+[main 3b41d7f] Auto-save: 2025-12-25 13:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5fb6ed5..3b41d7f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 13:30:01
+[main a716d0f] Auto-save: 2025-12-25 13:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3b41d7f..a716d0f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 14:00:01
+[main d765e72] Auto-save: 2025-12-25 14:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a716d0f..d765e72  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 14:30:01
+[main 892de84] Auto-save: 2025-12-25 14:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d765e72..892de84  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 15:00:01
+[main a9ea7d7] Auto-save: 2025-12-25 15:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   892de84..a9ea7d7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 15:30:01
+[main 37ac5e8] Auto-save: 2025-12-25 15:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a9ea7d7..37ac5e8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 16:00:01
+[main 1cb410c] Auto-save: 2025-12-25 16:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   37ac5e8..1cb410c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 16:30:01
+[main 734ec1b] Auto-save: 2025-12-25 16:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1cb410c..734ec1b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 17:00:01
+[main ec4a15c] Auto-save: 2025-12-25 17:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   734ec1b..ec4a15c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 17:30:01
+[main 4493935] Auto-save: 2025-12-25 17:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ec4a15c..4493935  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 18:00:01
+[main 305ee26] Auto-save: 2025-12-25 18:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4493935..305ee26  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 18:30:01
+[main fcced9b] Auto-save: 2025-12-25 18:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   305ee26..fcced9b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 19:00:01
+[main 4693747] Auto-save: 2025-12-25 19:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fcced9b..4693747  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 19:30:01
+[main 0a66d2c] Auto-save: 2025-12-25 19:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4693747..0a66d2c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 20:00:01
+[main f14ea5d] Auto-save: 2025-12-25 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0a66d2c..f14ea5d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 20:30:01
+[main 2f79cae] Auto-save: 2025-12-25 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f14ea5d..2f79cae  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 21:00:01
+[main 9bff411] Auto-save: 2025-12-25 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2f79cae..9bff411  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 21:30:01
+[main 4a094d1] Auto-save: 2025-12-25 21:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9bff411..4a094d1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 22:00:01
+[main b7736ad] Auto-save: 2025-12-25 22:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4a094d1..b7736ad  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 22:30:01
+[main 60dc27a] Auto-save: 2025-12-25 22:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b7736ad..60dc27a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 23:00:01
+[main 6994f05] Auto-save: 2025-12-25 23:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   60dc27a..6994f05  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-25 23:30:01
+[main 7ca598a] Auto-save: 2025-12-25 23:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6994f05..7ca598a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 00:00:01
+[main 19cfa5c] Auto-save: 2025-12-26 00:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7ca598a..19cfa5c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 00:30:01
+[main ad6b65f] Auto-save: 2025-12-26 00:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   19cfa5c..ad6b65f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 01:00:01
+[main 2025cf5] Auto-save: 2025-12-26 01:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ad6b65f..2025cf5  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 01:30:01
+[main 4a74fdd] Auto-save: 2025-12-26 01:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2025cf5..4a74fdd  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 02:00:01
+[main 2bd4cab] Auto-save: 2025-12-26 02:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4a74fdd..2bd4cab  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 02:30:01
+[main 4827612] Auto-save: 2025-12-26 02:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2bd4cab..4827612  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 03:00:01
+[main 5040a23] Auto-save: 2025-12-26 03:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4827612..5040a23  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 03:30:01
+[main e30d094] Auto-save: 2025-12-26 03:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5040a23..e30d094  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 04:00:01
+[main fe65019] Auto-save: 2025-12-26 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e30d094..fe65019  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 04:30:01
+[main 3dfef78] Auto-save: 2025-12-26 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fe65019..3dfef78  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 05:00:01
+[main f918543] Auto-save: 2025-12-26 05:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3dfef78..f918543  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 05:30:01
+[main 6e0ba56] Auto-save: 2025-12-26 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f918543..6e0ba56  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 06:00:01
+[main a8db15d] Auto-save: 2025-12-26 06:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6e0ba56..a8db15d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 06:30:01
+[main b661118] Auto-save: 2025-12-26 06:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a8db15d..b661118  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 07:00:01
+[main 74f8a1a] Auto-save: 2025-12-26 07:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b661118..74f8a1a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 07:30:01
+[main 5432946] Auto-save: 2025-12-26 07:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   74f8a1a..5432946  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 08:00:01
+[main 5c07739] Auto-save: 2025-12-26 08:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5432946..5c07739  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 08:30:01
+[main acf6e89] Auto-save: 2025-12-26 08:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5c07739..acf6e89  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 09:00:01
+[main ef43b9d] Auto-save: 2025-12-26 09:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   acf6e89..ef43b9d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 09:30:01
+[main d271f9f] Auto-save: 2025-12-26 09:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ef43b9d..d271f9f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 10:00:01
+[main 9a3596d] Auto-save: 2025-12-26 10:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d271f9f..9a3596d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 10:30:01
+[main c877730] Auto-save: 2025-12-26 10:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9a3596d..c877730  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 11:00:01
+[main fb5deab] Auto-save: 2025-12-26 11:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c877730..fb5deab  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 11:30:01
+[main dce1bbd] Auto-save: 2025-12-26 11:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fb5deab..dce1bbd  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 12:00:01
+[main 5c4acb2] Auto-save: 2025-12-26 12:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   dce1bbd..5c4acb2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 12:30:01
+[main d6642fc] Auto-save: 2025-12-26 12:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5c4acb2..d6642fc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 13:00:01
+[main 8a1c653] Auto-save: 2025-12-26 13:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d6642fc..8a1c653  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 13:30:01
+[main 3c14b23] Auto-save: 2025-12-26 13:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8a1c653..3c14b23  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 14:00:01
+[main e42529a] Auto-save: 2025-12-26 14:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3c14b23..e42529a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 14:30:01
+[main 15e66e1] Auto-save: 2025-12-26 14:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e42529a..15e66e1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 15:00:01
+[main 6b6b967] Auto-save: 2025-12-26 15:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   15e66e1..6b6b967  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 15:30:01
+[main c6158fc] Auto-save: 2025-12-26 15:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6b6b967..c6158fc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 16:00:01
+[main e5ef347] Auto-save: 2025-12-26 16:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c6158fc..e5ef347  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 16:30:01
+[main db24b7a] Auto-save: 2025-12-26 16:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e5ef347..db24b7a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 17:00:01
+[main b90c1d9] Auto-save: 2025-12-26 17:00
+ 1 file changed, 2 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   db24b7a..b90c1d9  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 17:30:01
+[main 9eec30d] Auto-save: 2025-12-26 17:30
+ 18 files changed, 4918 insertions(+)
+ create mode 100644 nhb_cooperation/CooperativeNetworkGame.py
+ create mode 100644 nhb_cooperation/config.py
+ create mode 100644 nhb_cooperation/evaluation.py
+ create mode 100644 nhb_cooperation/planner.py
+ create mode 100644 nhb_cooperation/player.py
+ create mode 100644 nhb_cooperation/train_server.py
+ create mode 100644 nhb_cooperation/visualization.py
+ create mode 100644 nhb_cooperation/wandb_config.py
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/251221-\345\217\257\344\273\245\345\260\235\350\257\225\347\232\204\346\226\271\345\220\221-\346\234\200\346\226\260plan.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/README.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/note-12-23.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/\344\270\216\350\257\276\347\250\213\347\232\204\347\273\223\345\220\210.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/\346\225\260\346\215\256\347\211\271\347\202\271.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272-\344\270\244\345\210\206\351\222\237\346\261\207\346\212\245\350\204\232\346\234\254.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272-\346\234\237\346\234\253\344\275\234\344\270\232-\351\200\211\351\242\230\346\200\235\350\267\257-\345\205\210\345\260\204\347\256\255.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272-\351\200\211\351\242\230\346\200\235\350\200\203.md"
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/\347\216\260\345\234\250\346\240\271\346\215\256\346\210\221\347\232\204\347\237\245\344\271\216\346\225\260\346\215\256\351\233\206\347\232\204\347\211\271\347\202\271\344\273\245\345\217\212\345\221\203\346\234\200\347\273\210\347\241\256\345\256\232\347\232\204\347\233\270\345\205\263\346\226\271\346\263\225\344\273\245\345\217\212\347\273\223\345\220\210\350\200\201\345\270\210\344\270\212\350\257\276\346\211\200\350\256\262\347\232\204\345\206\205\345\256\271\344\273\245\345\217\212\350\257\276\347\250\213\345\244\247\347\272\262\346\237\245\345\210\260\347\232\204\346\226\271....md"
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b90c1d9..9eec30d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 18:00:01
+[main d1108a4] Auto-save: 2025-12-26 18:00
+ 20 files changed, 43369 insertions(+)
+ create mode 100644 nhb_cooperation/logs/training.pid
+ create mode 100644 nhb_cooperation/logs/training_run_20251226_174555_100K.log
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/logs/run_20251226_174555_100K.log
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/metrics_history.json
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/best_model.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep10000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep15000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep20000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep5000.pth
+ create mode 100755 nhb_cooperation/start_training.sh
+ create mode 120000 nhb_cooperation/wandb/debug-internal.log
+ create mode 120000 nhb_cooperation/wandb/debug.log
+ create mode 120000 nhb_cooperation/wandb/latest-run
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/output.log
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/wandb-metadata.json
+ create mode 120000 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/logs/debug-core.log
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/logs/debug-internal.log
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/logs/debug.log
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/run-myd30ubs.wandb
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9eec30d..d1108a4  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 18:30:01
+[main 0530533] Auto-save: 2025-12-26 18:30
+ 15 files changed, 93548 insertions(+), 2 deletions(-)
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep25000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep30000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep35000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep40000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep45000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep50000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep55000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep60000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep65000.pth
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d1108a4..0530533  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 19:00:01
+[main ccfda22] Auto-save: 2025-12-26 19:00
+ 18 files changed, 67562 insertions(+), 2 deletions(-)
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/final_metrics.json
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep100000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep70000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep75000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep80000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep85000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep90000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep95000.pth
+ create mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/final_model.pth
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/config.yaml
+ create mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/wandb-summary.json
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0530533..ccfda22  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 19:30:01
+[main 3e288ba] Auto-save: 2025-12-26 19:30
+ 1 file changed, 19 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   ccfda22..3e288ba  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 20:00:01
+[main b764cf8] Auto-save: 2025-12-26 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3e288ba..b764cf8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 20:30:01
+[main f855502] Auto-save: 2025-12-26 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b764cf8..f855502  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 21:00:01
+[main d77c775] Auto-save: 2025-12-26 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f855502..d77c775  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 21:30:01
+[main 33d7846] Auto-save: 2025-12-26 21:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d77c775..33d7846  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 22:00:01
+[main 6dffc55] Auto-save: 2025-12-26 22:00
+ 48 files changed, 8 insertions(+), 206869 deletions(-)
+ delete mode 100644 nhb_cooperation/CooperativeNetworkGame.py
+ delete mode 100644 nhb_cooperation/config.py
+ delete mode 100644 nhb_cooperation/evaluation.py
+ delete mode 100644 nhb_cooperation/logs/training.pid
+ delete mode 100644 nhb_cooperation/logs/training_run_20251226_174555_100K.log
+ delete mode 100644 nhb_cooperation/planner.py
+ delete mode 100644 nhb_cooperation/player.py
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/final_metrics.json
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/logs/run_20251226_174555_100K.log
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/metrics_history.json
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/best_model.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep10000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep100000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep15000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep20000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep25000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep30000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep35000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep40000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep45000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep5000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep50000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep55000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep60000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep65000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep70000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep75000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep80000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep85000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep90000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/checkpoint_ep95000.pth
+ delete mode 100644 nhb_cooperation/results/run_20251226_174555_100K/models/final_model.pth
+ delete mode 100755 nhb_cooperation/start_training.sh
+ delete mode 100644 nhb_cooperation/train_server.py
+ delete mode 100644 nhb_cooperation/visualization.py
+ delete mode 120000 nhb_cooperation/wandb/debug-internal.log
+ delete mode 120000 nhb_cooperation/wandb/debug.log
+ delete mode 120000 nhb_cooperation/wandb/latest-run
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/config.yaml
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/output.log
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/wandb-metadata.json
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/files/wandb-summary.json
+ delete mode 120000 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/logs/debug-core.log
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/logs/debug-internal.log
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/logs/debug.log
+ delete mode 100644 nhb_cooperation/wandb/run-20251226_174558-myd30ubs/run-myd30ubs.wandb
+ delete mode 100644 nhb_cooperation/wandb_config.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   33d7846..6dffc55  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 22:30:01
+[main a816a51] Auto-save: 2025-12-26 22:30
+ 1 file changed, 55 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6dffc55..a816a51  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 23:00:01
+[main 055296b] Auto-save: 2025-12-26 23:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a816a51..055296b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-26 23:30:01
+[main f4ea05f] Auto-save: 2025-12-26 23:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   055296b..f4ea05f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 00:00:01
+[main 8d94a7c] Auto-save: 2025-12-27 00:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f4ea05f..8d94a7c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 00:30:01
+[main 92173c0] Auto-save: 2025-12-27 00:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8d94a7c..92173c0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 01:00:01
+[main e02a062] Auto-save: 2025-12-27 01:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   92173c0..e02a062  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 01:30:01
+[main 0a8e87a] Auto-save: 2025-12-27 01:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e02a062..0a8e87a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 02:00:01
+[main a03831d] Auto-save: 2025-12-27 02:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0a8e87a..a03831d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 02:30:01
+[main 0164bc2] Auto-save: 2025-12-27 02:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a03831d..0164bc2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 03:00:01
+[main b85125b] Auto-save: 2025-12-27 03:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0164bc2..b85125b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 03:30:01
+[main 46a928b] Auto-save: 2025-12-27 03:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b85125b..46a928b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 04:00:01
+[main fe05b1a] Auto-save: 2025-12-27 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   46a928b..fe05b1a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 04:30:01
+[main 8c3976f] Auto-save: 2025-12-27 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fe05b1a..8c3976f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 05:00:01
+[main 6ef4551] Auto-save: 2025-12-27 05:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8c3976f..6ef4551  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 05:30:01
+[main 186527a] Auto-save: 2025-12-27 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6ef4551..186527a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 06:00:01
+[main 9edcb1c] Auto-save: 2025-12-27 06:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   186527a..9edcb1c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 06:30:01
+[main fd7c26e] Auto-save: 2025-12-27 06:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9edcb1c..fd7c26e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 07:00:01
+[main 9225aee] Auto-save: 2025-12-27 07:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fd7c26e..9225aee  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 07:30:01
+[main e938889] Auto-save: 2025-12-27 07:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9225aee..e938889  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 08:00:01
+[main 3e7eb85] Auto-save: 2025-12-27 08:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e938889..3e7eb85  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 08:30:01
+[main 2e19060] Auto-save: 2025-12-27 08:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3e7eb85..2e19060  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 09:00:02
+[main 4f9d474] Auto-save: 2025-12-27 09:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2e19060..4f9d474  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 09:30:01
+[main da22ba6] Auto-save: 2025-12-27 09:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   4f9d474..da22ba6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 10:00:01
+[main a8719e7] Auto-save: 2025-12-27 10:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   da22ba6..a8719e7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 10:30:01
+[main 1e623c6] Auto-save: 2025-12-27 10:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a8719e7..1e623c6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 11:00:01
+[main 5440037] Auto-save: 2025-12-27 11:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1e623c6..5440037  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 11:30:01
+[main f12f078] Auto-save: 2025-12-27 11:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5440037..f12f078  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 12:00:01
+[main 35e8736] Auto-save: 2025-12-27 12:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f12f078..35e8736  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 12:30:01
+[main d14c73e] Auto-save: 2025-12-27 12:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   35e8736..d14c73e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 13:00:01
+[main 2ce766d] Auto-save: 2025-12-27 13:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d14c73e..2ce766d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 13:30:01
+[main 22b79cd] Auto-save: 2025-12-27 13:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2ce766d..22b79cd  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 14:00:01
+[main a93fda3] Auto-save: 2025-12-27 14:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   22b79cd..a93fda3  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 14:30:01
+[main d581fd2] Auto-save: 2025-12-27 14:30
+ 1 file changed, 2 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   8fd7c96..d581fd2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 15:00:01
+[main 0888ad7] Auto-save: 2025-12-27 15:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   d581fd2..0888ad7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 15:30:01
+[main f59bca8] Auto-save: 2025-12-27 15:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0888ad7..f59bca8  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 16:00:01
+[main 3361155] Auto-save: 2025-12-27 16:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f59bca8..3361155  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 16:30:01
+[main 67cf9dc] Auto-save: 2025-12-27 16:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3361155..67cf9dc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 17:00:01
+[main c0b43d0] Auto-save: 2025-12-27 17:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   67cf9dc..c0b43d0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 17:30:01
+[main cdcaa55] Auto-save: 2025-12-27 17:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c0b43d0..cdcaa55  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 18:00:01
+[main 3e8aa01] Auto-save: 2025-12-27 18:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   cdcaa55..3e8aa01  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 18:30:01
+[main b5a25b0] Auto-save: 2025-12-27 18:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3e8aa01..b5a25b0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 19:00:01
+[main 3dd5979] Auto-save: 2025-12-27 19:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b5a25b0..3dd5979  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 19:30:01
+[main f7c563b] Auto-save: 2025-12-27 19:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3dd5979..f7c563b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 20:00:01
+[main f0efbda] Auto-save: 2025-12-27 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f7c563b..f0efbda  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 20:30:01
+[main 9b338cf] Auto-save: 2025-12-27 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f0efbda..9b338cf  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 21:00:01
+[main 9f8a6fc] Auto-save: 2025-12-27 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9b338cf..9f8a6fc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 21:30:01
+[main 0a7a3c6] Auto-save: 2025-12-27 21:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   9f8a6fc..0a7a3c6  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 22:00:01
+[main 70c755f] Auto-save: 2025-12-27 22:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0a7a3c6..70c755f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 22:30:01
+[main a0e41e2] Auto-save: 2025-12-27 22:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   70c755f..a0e41e2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 23:00:01
+[main fac494e] Auto-save: 2025-12-27 23:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a0e41e2..fac494e  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-27 23:30:01
+[main 5970292] Auto-save: 2025-12-27 23:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fac494e..5970292  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 00:00:01
+[main 5c30dab] Auto-save: 2025-12-28 00:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5970292..5c30dab  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 00:30:01
+[main fe9b3de] Auto-save: 2025-12-28 00:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5c30dab..fe9b3de  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 01:00:01
+[main 47d3c10] Auto-save: 2025-12-28 01:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   fe9b3de..47d3c10  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 01:30:01
+[main 0bad106] Auto-save: 2025-12-28 01:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   47d3c10..0bad106  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 02:00:01
+[main a41e334] Auto-save: 2025-12-28 02:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   0bad106..a41e334  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 02:30:01
+[main 6c9b233] Auto-save: 2025-12-28 02:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a41e334..6c9b233  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 03:00:01
+[main 68473e3] Auto-save: 2025-12-28 03:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6c9b233..68473e3  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 03:30:01
+[main 3c03ad3] Auto-save: 2025-12-28 03:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   68473e3..3c03ad3  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 04:00:01
+[main 676e0f9] Auto-save: 2025-12-28 04:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3c03ad3..676e0f9  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 04:30:01
+[main 3eee195] Auto-save: 2025-12-28 04:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   676e0f9..3eee195  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 05:00:01
+[main b098128] Auto-save: 2025-12-28 05:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3eee195..b098128  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 05:30:01
+[main 00d43db] Auto-save: 2025-12-28 05:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b098128..00d43db  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 06:00:01
+[main 5835345] Auto-save: 2025-12-28 06:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   00d43db..5835345  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 06:30:01
+[main 1ada679] Auto-save: 2025-12-28 06:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   5835345..1ada679  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 07:00:02
+[main 91848df] Auto-save: 2025-12-28 07:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1ada679..91848df  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 07:30:02
+[main 51e3226] Auto-save: 2025-12-28 07:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   91848df..51e3226  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 08:00:01
+[main bb2d3eb] Auto-save: 2025-12-28 08:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   51e3226..bb2d3eb  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 08:30:01
+[main 808cabe] Auto-save: 2025-12-28 08:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   bb2d3eb..808cabe  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 09:00:01
+[main 6a7a39f] Auto-save: 2025-12-28 09:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   808cabe..6a7a39f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 09:30:01
+[main b968031] Auto-save: 2025-12-28 09:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6a7a39f..b968031  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 10:00:01
+[main a1342b2] Auto-save: 2025-12-28 10:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   b968031..a1342b2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 10:30:01
+[main a0b9a74] Auto-save: 2025-12-28 10:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a1342b2..a0b9a74  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 11:00:01
+[main 183a512] Auto-save: 2025-12-28 11:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   a0b9a74..183a512  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 11:30:01
+[main 850d67a] Auto-save: 2025-12-28 11:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   183a512..850d67a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 12:00:01
+[main 59c6cc7] Auto-save: 2025-12-28 12:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   850d67a..59c6cc7  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 12:30:01
+[main 1f04685] Auto-save: 2025-12-28 12:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   59c6cc7..1f04685  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 13:00:01
+[main 877d20c] Auto-save: 2025-12-28 13:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   1f04685..877d20c  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 13:30:01
+[main 7f3ccf0] Auto-save: 2025-12-28 13:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   877d20c..7f3ccf0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 14:00:01
+[main 69a4101] Auto-save: 2025-12-28 14:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7f3ccf0..69a4101  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 14:30:01
+[main 6cf333d] Auto-save: 2025-12-28 14:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   69a4101..6cf333d  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 15:00:01
+[main e5fe52b] Auto-save: 2025-12-28 15:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   6cf333d..e5fe52b  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 15:30:01
+[main 33ecdf2] Auto-save: 2025-12-28 15:30
+ 2 files changed, 182 insertions(+)
+ create mode 100644 "\346\225\260\346\215\256\347\247\221\345\255\246\345\257\274\350\256\272_\346\234\237\346\234\253\345\244\247\344\275\234\344\270\232/MinerU_markdown_\346\226\255\347\202\271_20251228151810_2005176429859799040.md"
+To github.com:C5-jpg/ZhihuRec-Project.git
+   e5fe52b..33ecdf2  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 16:00:01
+[main 07b3deb] Auto-save: 2025-12-28 16:00
+ 18 files changed, 1631 insertions(+)
+ create mode 100644 RDD_implementation_plan.md
+ create mode 100644 logs/rdd_analysis_1.log
+ create mode 100644 logs/rdd_data_prep.log
+ create mode 100644 logs/rdd_data_prep_fixed.log
+ create mode 100644 output/RDD_Analysis_Summary.md
+ create mode 100644 output/font_test.png
+ create mode 100644 output/rdd_figures/fig1_excellent_rate_distribution.png
+ create mode 100644 output/rdd_figures/fig2_time_trend.png
+ create mode 100644 output/rdd_figures/fig3_follower_distribution.png
+ create mode 100644 output/rdd_figures/fig4_first_stage_fitting.png
+ create mode 100644 output/rdd_figures/fig4_mccrary_density_test.png
+ create mode 100644 output/rdd_figures/fig5_bandwidth_sensitivity.png
+ create mode 100644 output/rdd_figures/fig6_rdd_discontinuity.png
+ create mode 100644 output/rdd_results/author_analysis_data.parquet
+ create mode 100644 src/font_config.py
+ create mode 100644 src/rdd/rdd_analysis_1.py
+ create mode 100644 src/rdd/rdd_data_prep.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   33ecdf2..07b3deb  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 16:30:01
+[main cafa8a1] Auto-save: 2025-12-28 16:30
+ 11 files changed, 1658 insertions(+)
+ create mode 100644 logs/rdd_analysis_1_fixed.log
+ create mode 100644 logs/rdd_analysis_2.log
+ create mode 100644 logs/rdd_analysis_5.log
+ create mode 100644 output/RDD_Final_Report.md
+ create mode 100644 output/rdd_figures/fig10_bandwidth_sensitivity_10k.png
+ create mode 100644 output/rdd_figures/fig7_512_bandwidth_sensitivity.png
+ create mode 100644 output/rdd_figures/fig8_512_rit_discontinuity.png
+ create mode 100644 output/rdd_figures/fig9_10k_rdd_discontinuity.png
+ create mode 100644 src/rdd/rdd_analysis_2.py
+ create mode 100644 src/rdd/rdd_analysis_5.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   07b3deb..cafa8a1  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 17:00:01
+[main c4b56fd] Auto-save: 2025-12-28 17:00
+ 1 file changed, 2 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   2290cba..c4b56fd  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 17:30:01
+[main 793f6ec] Auto-save: 2025-12-28 17:30
+ 19 files changed, 1812 insertions(+)
+ create mode 100644 "RDD_Visualization_\344\274\230\345\214\226\346\212\245\345\221\212_O\345\245\226\346\260\264\345\207\206.md"
+ create mode 100644 "logs/rdd_visualization_o\345\245\226.log"
+ create mode 100644 "output/rdd_figures/fig1_mccrary_density_o\345\245\226.pdf"
+ create mode 100644 "output/rdd_figures/fig1_mccrary_density_o\345\245\226.png"
+ create mode 100644 "output/rdd_figures/fig2_first_stage_fitting_o\345\245\226.pdf"
+ create mode 100644 "output/rdd_figures/fig2_first_stage_fitting_o\345\245\226.png"
+ create mode 100644 "output/rdd_figures/fig3_bandwidth_sensitivity_o\345\245\226.pdf"
+ create mode 100644 "output/rdd_figures/fig3_bandwidth_sensitivity_o\345\245\226.png"
+ create mode 100644 "output/rdd_figures/fig4_rdd_discontinuity_o\345\245\226.pdf"
+ create mode 100644 "output/rdd_figures/fig4_rdd_discontinuity_o\345\245\226.png"
+ create mode 100644 "output/rdd_figures/fig5_512_rit_discontinuity_o\345\245\226.pdf"
+ create mode 100644 "output/rdd_figures/fig5_512_rit_discontinuity_o\345\245\226.png"
+ create mode 100644 "output/rdd_figures/fig6_10k_rdd_discontinuity_o\345\245\226.pdf"
+ create mode 100644 "output/rdd_figures/fig6_10k_rdd_discontinuity_o\345\245\226.png"
+ create mode 100644 output/rdd_figures/publication_style_test.pdf
+ create mode 100644 output/rdd_figures/publication_style_test.png
+ create mode 100644 src/visualization/publication_style.py
+ create mode 100644 "src/visualization/rdd_visualization_o\345\245\226.py"
+To github.com:C5-jpg/ZhihuRec-Project.git
+   c4b56fd..793f6ec  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 18:00:01
+[main f589bfc] Auto-save: 2025-12-28 18:00
+ 16 files changed, 12977 insertions(+), 18 deletions(-)
+ create mode 100644 "RDD_\345\217\257\350\247\206\345\214\226\345\256\214\346\210\220\346\212\245\345\221\212_SVG\347\211\210\346\234\254.md"
+ rewrite "output/rdd_figures/fig1_mccrary_density_o\345\245\226.png" (95%)
+ create mode 100644 "output/rdd_figures/fig1_mccrary_density_o\345\245\226.svg"
+ rewrite "output/rdd_figures/fig2_first_stage_fitting_o\345\245\226.png" (94%)
+ create mode 100644 "output/rdd_figures/fig2_first_stage_fitting_o\345\245\226.svg"
+ rewrite "output/rdd_figures/fig3_bandwidth_sensitivity_o\345\245\226.png" (97%)
+ create mode 100644 "output/rdd_figures/fig3_bandwidth_sensitivity_o\345\245\226.svg"
+ rewrite "output/rdd_figures/fig4_rdd_discontinuity_o\345\245\226.png" (85%)
+ create mode 100644 "output/rdd_figures/fig4_rdd_discontinuity_o\345\245\226.svg"
+ rewrite "output/rdd_figures/fig5_512_rit_discontinuity_o\345\245\226.png" (85%)
+ create mode 100644 "output/rdd_figures/fig5_512_rit_discontinuity_o\345\245\226.svg"
+ rewrite "output/rdd_figures/fig6_10k_rdd_discontinuity_o\345\245\226.png" (63%)
+ create mode 100644 "output/rdd_figures/fig6_10k_rdd_discontinuity_o\345\245\226.svg"
+To github.com:C5-jpg/ZhihuRec-Project.git
+   793f6ec..f589bfc  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 18:30:01
+[main f679af3] Auto-save: 2025-12-28 18:30
+ 1 file changed, 21 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f589bfc..f679af3  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 19:00:01
+[main 3de5ef0] Auto-save: 2025-12-28 19:00
+ 3 files changed, 676 insertions(+)
+ create mode 100644 "RDD_SVG\344\270\255\346\226\207\346\230\276\347\244\272\351\227\256\351\242\230-\346\234\200\347\273\210\350\247\243\345\206\263\346\226\271\346\241\210.md"
+ create mode 100644 diagnose_svg_font.py
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f679af3..3de5ef0  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 19:30:01
+[main 7e94785] Auto-save: 2025-12-28 19:30
+ 1 file changed, 10 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   3de5ef0..7e94785  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 20:00:01
+[main f53884f] Auto-save: 2025-12-28 20:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   7e94785..f53884f  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 20:30:01
+[main 409d382] Auto-save: 2025-12-28 20:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   f53884f..409d382  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 21:00:01
+[main 817cc12] Auto-save: 2025-12-28 21:00
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   409d382..817cc12  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 21:30:01
+[main 788a13a] Auto-save: 2025-12-28 21:30
+ 10 files changed, 7491 insertions(+)
+ create mode 100644 output/rdd_figures/fig1_mccrary_density_seaborn.png
+ create mode 100644 output/rdd_figures/fig1_mccrary_density_seaborn.svg
+ create mode 100644 output/rdd_figures/fig2_first_stage_fitting_seaborn.png
+ create mode 100644 output/rdd_figures/fig2_first_stage_fitting_seaborn.svg
+ create mode 100644 output/rdd_figures/fig3_bandwidth_sensitivity_seaborn.png
+ create mode 100644 output/rdd_figures/fig3_bandwidth_sensitivity_seaborn.svg
+ create mode 100644 output/test_seaborn_simple.svg
+ create mode 100644 src/visualization/rdd_visualization_seaborn.py
+ create mode 100644 "src/visualization/rdd_visualization_seaborn_\351\253\230\347\272\247\347\211\210.py"
+To github.com:C5-jpg/ZhihuRec-Project.git
+   817cc12..788a13a  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 22:00:01
+[main 71cd309] Auto-save: 2025-12-28 22:00
+ 1 file changed, 17 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   788a13a..71cd309  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 22:30:01
+[main bd089a5] Auto-save: 2025-12-28 22:30
+ 1 file changed, 8 insertions(+)
+To github.com:C5-jpg/ZhihuRec-Project.git
+   71cd309..bd089a5  main -> main
+✅ Push Success
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 23:00:01
+[main c657fa6] Auto-save: 2025-12-28 23:00
+ 1 file changed, 8 insertions(+)
+git@ssh.github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+❌ Push Failed (Check network or conflicts)
+----------------------------------------
+----------------------------------------
+Start Sync: 2025-12-28 23:30:01
+[main c06d801] Auto-save: 2025-12-28 23:30
+ 1 file changed, 2 insertions(+)
+git@ssh.github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+❌ Push Failed (Check network or conflicts)
+----------------------------------------
